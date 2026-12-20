@@ -1,5 +1,5 @@
 # Lab 1: Basic Connectivity (Cisco Modeling Labs)
-My personal homelab for CompTIA Network+ study; Built and tested in Cisco Modeling Labs (CMT).
+My personal homelab for CompTIA Network+ study. Built and tested in Cisco Modeling Labs (CML).
 
 ## Goal
 Connect two hosts through a switch on one subnet, then watch how ARP and ICMP work at the packet level. Breaking the network on purpose in two different ways and diagnosing each failure based on evidence.
@@ -19,7 +19,7 @@ Nodes:
 | Device | Interface | IP | Mask | MAC |
 | :-- | :--: | :--: | :--: | --: |
 | H1 | eth0 | 192.168.10.11 | 255.255.255.0 (/24) | 52:54:00:bf:8f:dd |
-| H2 | eth1 | 192.168.10.12 | 255.255.255.0 (/24) | 52:54:00:06:28:f1 |
+| H2 | eth0 | 192.168.10.12 | 255.255.255.0 (/24) | 52:54:00:06:28:f1 |
 
 No gateway is configured. All traffic stays inside 192.168.10.0/24.
 
@@ -43,7 +43,7 @@ ip addr show eth0
 ## Testing
 ```
 ip neigh
-ping -c 4 192.168.10.12
+ping -c 2 192.168.10.12
 ip neigh
 ```
 
