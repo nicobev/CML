@@ -5,7 +5,7 @@ My personal homelab for CompTIA Network+ study. Built and tested in Cisco Modeli
 Connect two hosts through a switch on one subnet, then watch how ARP and ICMP work at the packet level. Breaking the network on purpose in two different ways and diagnosing each failure based on evidence.
 
 ## Topology
-
+![Topology](screenshots/topology.png)
 | Link | Device A | Device B |
 | :-- | :--: | --: |
 | 1 | H1 eth0 | SW1 GigabitEthernet0/1 | 
